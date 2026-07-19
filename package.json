@@ -1,0 +1,9 @@
+{
+  "name": "low-poly-shiba-model",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node generate-assets.mjs && node render-preview.mjs"
+  }
+}
